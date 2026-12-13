@@ -1,0 +1,13 @@
+schema: "classroom50/repo-config/v1"
+classroom: "nit-programming-language-2026"
+assignment: "k1006"
+secret: "nmm2dsr0"
+owner:
+  username: "Chen-23-senu"
+  id: 337920417
+  accepted_at: "2026-12-13T08:43:29Z"
+source:
+  owner: "nit-robotics-ProgrammingLanguage-2026"
+  owner_id: 326343566
+  repo: "template-task1006-dynamic_array"
+  branch: "main"
